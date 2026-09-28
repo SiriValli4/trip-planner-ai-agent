@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-06-28T13:32:17.238586",
+  "trip": {
+    "city": "Paris, France",
+    "days": 3,
+    "pace": "moderate",
+    "interests": [
+      "attraction",
+      "food",
+      "history"
+    ],
+    "constraints": []
+  },
+  "itinerary": "Based on the search results, here is a detailed 3-day itinerary for a trip to Paris, France:\n\nDay 1:\n1. **The Louvre** (9:00 am - 12:00 pm): As one of the world's largest and most famous museums, The Louvre is a must-visit attraction in Paris. With a collection of over 550,000 works of art and artifacts from around the world, including the Mona Lisa, you'll want to spend at least 3 hours exploring the museum's vast collections. Be sure to book your tickets in advance to avoid long wait times.\n2. **Lunch at a traditional French bistro** (12:00 pm - 1:30 pm): After a morning of art and history, take a break for lunch at a traditional French bistro. Try a classic dish like escargots, ratatouille, or confit de canard, and wash it down with a glass of wine. \n3. **Explore the Latin Quarter** (2:00 pm - 5:00 pm): The Latin Quarter is a historic and charming neighborhood that's home to narrow streets, charming cafes, and picturesque plazas. Take your time to wander the streets, visit the Luxembourg Gardens, and explore the area's many bookstores, souvenir shops, and street performers.\n4. **Dinner at a Michelin-starred restaurant** (7:00 pm - 10:00 pm): Paris is renowned for its fine dining, and there's no better way to experience it than at a Michelin-starred restaurant. Choose from a variety of options, from modern French cuisine to traditional haute cuisine, and be sure to book your table well in advance.\n\nDay 2:\n1. **Notre-Dame Cathedral** (9:00 am - 10:30 am): This beautiful and historic cathedral is one of the most famous landmarks in Paris. Take a stroll along the Seine River and admire the cathedral's stunning Gothic architecture. You can also take a guided tour inside the cathedral to learn more about its history and significance.\n2. **Lunch at a street food market** (11:00 am - 12:30 pm): Paris has a vibrant street food scene, with many markets and vendors offering a wide range of delicious and affordable options. Try a classic crepe, a baguette sandwich, or a plate of escargots, and enjoy the lively atmosphere of the market.\n3. **The Eiffel Tower** (1:00 pm - 3:00 pm): No trip to Paris would be complete without a visit to the iconic Eiffel Tower. Take the elevator to the top for breathtaking views of the city, or enjoy a picnic lunch on the grassy areas surrounding the tower.\n4. **Montmartre neighborhood** (4:00 pm - 7:00 pm): This charming and historic neighborhood is known for its narrow streets, charming cafes, and stunning views of the city. Take your time to explore the area, visit the Sacre-Coeur Basilica, and enjoy the street performers and artists.\n\nDay 3:\n1. **Palace of Versailles** (9:00 am - 12:00 pm): Take a day trip to the Palace of Versailles, one of the most famous and opulent palaces in the world. With its stunning architecture, beautiful gardens, and impressive art collections, you'll want to spend at least 3 hours exploring the palace and its grounds. Be sure to book your tickets in advance to avoid long wait times.\n2. **Lunch at a traditional French bakery** (12:00 pm - 1:30 pm): After a morning of palace-hopping, take a break for lunch at a traditional French bakery. Try a classic baguette sandwich, a croissant, or a pain au chocolat, and wash it down with a cup of coffee or tea.\n3. **Musee d'Orsay** (2:00 pm - 5:00 pm): This museum is home to an impressive collection of Impressionist and Post-Impressionist art, including works by Monet, Renoir, and Van Gogh. Take your time to explore the museum's collections, and be sure to check out the beautiful clock tower and stunning views of the city.\n4. **Farewell dinner at a classic Parisian bistro** (7:00 pm - 10:00 pm): For your final night in Paris, choose a classic Parisian bistro and enjoy a delicious meal of traditional French cuisine. Try a classic dish like coq au vin, bouillabaisse, or duck confit, and wash it down with a glass of wine.\n\nRemember to take your time, enjoy the sights and sounds of the city, and don't hesitate to ask for help or directions if you need it. Bon voyage and à bientôt à Paris!",
+  "places_found": [],
+  "guide_passages_used": 2,
+  "agent_stats": {
+    "steps": 2,
+    "tool_calls": 2,
+    "model": "llama-3.3-70b-versatile"
+  }
+}
